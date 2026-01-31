@@ -1,2 +1,4 @@
 # cryptography-math-foundations
-Beginner-friendly Python implementations of number theory and algebraic structures used in public-key cryptography, including prime checking, GCD, Euler’s theorem, and modular arithmetic.
+Python programs demonstrating fundamental number theory and algebraic structures used in public-key cryptography.
+Includes prime checking, GCD, Euler’s Phi Function, Fermat’s and Euler’s theorems, and modular arithmetic.
+Also verifies Group, Ring, and Field properties under modular operations.
